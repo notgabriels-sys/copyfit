@@ -1,0 +1,38 @@
+[release]
+title = "Example transmission"
+artist = "Example Artist"
+requirements_basis = "Limits copied manually from a current destination editor before review."
+
+[[entries]]
+id = "release-description"
+position = 1
+destination = "Example release page"
+field = "Release description"
+text = """A fictional release description built to demonstrate a declared copy review.
+
+It describes no real artist, release, platform, or publication state."""
+max_characters = 300
+max_lines = 4
+state = "locked"
+notes = ""
+
+[[entries]]
+id = "short-blurb"
+position = 2
+destination = "Example artist page"
+field = "Short blurb"
+text = "A fictional short blurb for a fictional release."
+max_characters = 100
+state = "locked"
+notes = ""
+
+[[entries]]
+id = "mail-subject"
+position = 3
+destination = "Example mailing list"
+field = "Subject line"
+text = "Example Artist: Example transmission"
+max_characters = 60
+max_lines = 1
+state = "locked"
+notes = ""
